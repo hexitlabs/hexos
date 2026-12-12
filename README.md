@@ -1,6 +1,8 @@
+<a href="https://www.hexitlabs.com/"><img src="https://raw.githubusercontent.com/hexitlabs/hexos/main/.github/project.svg" alt="HexIT Labs · HexOS · Self-hosted agent teams" width="100%"></a>
+
 # HexOS
 
-**The OS for AI-powered businesses.**
+**Run a team of AI agents on your own infrastructure.**
 
 [![npm version](https://img.shields.io/npm/v/@hexitlabs/hexos)](https://www.npmjs.com/package/@hexitlabs/hexos)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -10,7 +12,9 @@
 
 ## What is HexOS?
 
-Deploy AI agent teams that work 24/7. Multi-channel support for Telegram, Discord, Slack, WhatsApp, Signal, and more. Persistent memory, safety guardrails, 55+ skills, and full self-hosting. One CLI to run your entire AI workforce.
+HexOS is a self-hosted runtime built on [OpenClaw](https://github.com/openclaw/openclaw). Use the CLI to set up agents, connect messaging channels and check the gateway. Each agent can have its own role, tools and workspace.
+
+[Quick start](#quick-start) · [Agent templates](#agent-templates) · [Channels](#supported-channels) · [Architecture](#architecture) · [CLI reference](#cli-reference)
 
 ## Quick Start
 
@@ -169,4 +173,4 @@ HexOS is built on [Clawdbot](https://github.com/openclaw/openclaw) (now OpenClaw
 
 ---
 
-Built by [HexIT Labs](https://hexitlabs.com) 🔷
+Built by [HexIT Labs](https://github.com/hexitlabs) · [Applied AI consulting](https://www.hexitlabs.com/services/ai-agents)
